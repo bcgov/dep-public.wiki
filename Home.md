@@ -1,0 +1,1 @@
+Modern Engagement Tools is an 18 Month Project commenced 4 April 2022 to develop a Common Component to address the growing need for public engagement.  The Product will be delivered in Prototype by 30 September 2022, Beta for EAO Dec 2022, EMLI for April 2023 and GDX June 2023.  The project is funded through the Telus Strategic Investment Fund.
